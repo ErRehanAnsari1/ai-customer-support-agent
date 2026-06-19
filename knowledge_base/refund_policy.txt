@@ -1,0 +1,6 @@
+Refund requests are processed within 5 business days.
+
+To request a refund:
+- Provide order ID
+- Provide payment receipt
+- Explain refund reason

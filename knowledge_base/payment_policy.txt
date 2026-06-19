@@ -1,0 +1,8 @@
+Payment failures may occur because:
+
+- Insufficient balance
+- Expired card
+- Bank verification issues
+- Network interruption
+
+Users should verify payment details and try again.

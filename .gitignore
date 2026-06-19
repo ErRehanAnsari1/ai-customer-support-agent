@@ -1,0 +1,25 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Database
+*.db
+
+# Chroma
+chroma_db/
+
+# Logs
+*.log

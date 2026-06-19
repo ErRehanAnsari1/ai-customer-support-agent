@@ -1,0 +1,9 @@
+Users can reset their password using the Forgot Password option.
+
+If login issues continue:
+- Verify email address
+- Clear browser cache
+- Reset password
+- Contact support
+
+for login issues,contact rehan support team
